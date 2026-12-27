@@ -1,0 +1,3 @@
+kind: Bug Fixes
+body: Color Go built-in types and Python True, False, None and self like their equivalents in other languages.
+time: 2026-12-27T16:37:51.05122-06:00

@@ -492,7 +492,8 @@
                 "constant.language",
                 "variable.language.this",
                 "variable.language.self",
-                "variable.language.super"
+                "variable.language.super",
+                "variable.language.special.self.python"
             ],
             "settings": {
                 "foreground": "#c8804a",
@@ -1081,10 +1082,18 @@
         {
             "name": "Go — built-in types",
             "scope": [
+                "storage.type.boolean.go",
+                "storage.type.byte.go",
+                "storage.type.error.go",
+                "storage.type.numeric.go",
+                "storage.type.rune.go",
+                "storage.type.string.go",
+                "storage.type.uintptr.go",
                 "support.type.builtin.go"
             ],
             "settings": {
-                "foreground": "#80a898"
+                "foreground": "#80a898",
+                "fontStyle": ""
             }
         },
         {
@@ -1094,6 +1103,16 @@
             ],
             "settings": {
                 "foreground": "#e8c87a"
+            }
+        },
+        {
+            "name": "Python — True, False and None",
+            "scope": [
+                "constant.language.python"
+            ],
+            "settings": {
+                "foreground": "#7ab870",
+                "fontStyle": "italic"
             }
         },
         {
