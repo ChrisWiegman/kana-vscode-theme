@@ -802,7 +802,7 @@
         {
             "name": "CSS values — colors",
             "scope": [
-                "support.constant.color.css",
+                "support.constant.color",
                 "constant.other.color.rgb-value.hex.css"
             ],
             "settings": {
@@ -822,18 +822,21 @@
             "name": "CSS units and numbers",
             "scope": [
                 "constant.numeric.css",
-                "keyword.other.unit.css"
+                "keyword.other.unit"
             ],
             "settings": {
-                "foreground": "#c8a060"
+                "foreground": "#c8a060",
+                "fontStyle": ""
             }
         },
         {
             "name": "CSS variables",
             "scope": [
                 "variable.css",
-                "variable.other.less",
-                "variable.scss"
+                "variable.argument.css",
+                "variable.scss",
+                "variable.other.readwrite.less",
+                "support.other.variable.less"
             ],
             "settings": {
                 "foreground": "#80a898"
