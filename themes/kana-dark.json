@@ -565,7 +565,10 @@
                 "variable.language.this",
                 "variable.language.self",
                 "variable.language.super",
-                "variable.language.special.self.python"
+                "variable.language.special.self.python",
+                "variable.language.special.cls.python",
+                "variable.parameter.function.language.special.self.python",
+                "variable.parameter.function.language.special.cls.python"
             ],
             "settings": {
                 "foreground": "#c8804a",
