@@ -39,6 +39,10 @@ install:
 test:
 	$(NPM) test
 
+.PHONY: colors
+colors:
+	node scripts/update-color-ids.js
+
 .PHONY: package
 package:
 	rm -f *.vsix

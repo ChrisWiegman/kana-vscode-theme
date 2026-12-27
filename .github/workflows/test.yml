@@ -28,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Validate theme
+      - name: Run tests
         run: npm test
 
       - name: Verify package builds

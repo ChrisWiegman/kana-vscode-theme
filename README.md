@@ -54,8 +54,11 @@ You'll need a current LTS version of [Node.js](https://nodejs.org).
 # Install dependencies
 make install
 
-# Validate the theme file
+# Run the tests
 make test
+
+# Refresh the list of VS Code colors the tests check against
+make colors
 
 # Add a changelog entry
 make change
