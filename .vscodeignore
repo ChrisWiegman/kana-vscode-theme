@@ -1,6 +1,12 @@
+.changes/**
+.claude/**
+.github/**
 .vscode/**
 .vscode-test/**
+assets/**
 node_modules/**
+scripts/**
+.changie.yaml
 .gitignore
 .vscodeignore
 Makefile
