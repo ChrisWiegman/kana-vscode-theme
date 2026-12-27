@@ -38,22 +38,7 @@
                 "uiTheme": "vs-dark",
                 "path": "./themes/kana-dark.json"
             }
-        ],
-        "configurationDefaults": {
-            "[Kana Dark]": {
-                "editor.fontVariations": true,
-                "editor.tokenColorCustomizations": {
-                    "textMateRules": [
-                        {
-                            "scope": "comment",
-                            "settings": {
-                                "fontStyle": "italic"
-                            }
-                        }
-                    ]
-                }
-            }
-        }
+        ]
     },
     "devDependencies": {
         "@vscode/vsce": "^4.1.1",
