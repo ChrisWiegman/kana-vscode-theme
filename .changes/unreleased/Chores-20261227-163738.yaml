@@ -1,3 +1,0 @@
-kind: Chores
-body: Fix the changelog command, which always ended in an error.
-time: 2026-12-27T16:37:38.476892-06:00

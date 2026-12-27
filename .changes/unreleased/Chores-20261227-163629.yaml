@@ -1,3 +1,0 @@
-kind: Chores
-body: Shrink the extension download from about 458 KB to 14 KB by leaving screenshots and development files out of the package.
-time: 2026-12-27T16:36:29.263638-06:00

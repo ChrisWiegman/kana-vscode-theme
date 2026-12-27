@@ -1,3 +1,0 @@
-kind: Security Fixes
-body: Update all project dependencies, fixing 4 advisories in minimatch, parse5 and semver.
-time: 2026-12-27T16:36:08.547314-06:00
