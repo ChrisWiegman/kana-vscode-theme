@@ -682,7 +682,8 @@
                 "keyword.operator.optional"
             ],
             "settings": {
-                "foreground": "#9a8878"
+                "foreground": "#9a8878",
+                "fontStyle": ""
             }
         },
         {
