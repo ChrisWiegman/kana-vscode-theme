@@ -910,6 +910,15 @@
             }
         },
         {
+            "name": "Markdown strikethrough",
+            "scope": [
+                "markup.strikethrough"
+            ],
+            "settings": {
+                "fontStyle": "strikethrough"
+            }
+        },
+        {
             "name": "Markdown inline code",
             "scope": [
                 "markup.inline.raw",
@@ -933,6 +942,7 @@
         {
             "name": "Markdown code fence markers",
             "scope": [
+                "markup.fenced_code.block.markdown punctuation.definition.markdown",
                 "punctuation.definition.fenced.markdown",
                 "punctuation.section.code.begin.markdown",
                 "punctuation.section.code.end.markdown"
@@ -988,9 +998,7 @@
             "name": "Markdown list bullets",
             "scope": [
                 "punctuation.definition.list.begin.markdown",
-                "beginning.punctuation.definition.list.markdown",
-                "markup.list.numbered.markdown",
-                "markup.list.unnumbered.markdown"
+                "beginning.punctuation.definition.list.markdown"
             ],
             "settings": {
                 "foreground": "#b06858"
