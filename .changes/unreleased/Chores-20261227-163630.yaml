@@ -1,0 +1,3 @@
+kind: Chores
+body: Validate syntax colors, semantic colors and font styles in tests, not just UI colors.
+time: 2026-12-27T16:36:30.793313-06:00

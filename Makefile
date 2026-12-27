@@ -25,6 +25,10 @@ clean:
 install:
 	$(NPM) ci
 
+.PHONY: test
+test:
+	$(NPM) test
+
 .PHONY: package
 package:
 	rm -f *.vsix
