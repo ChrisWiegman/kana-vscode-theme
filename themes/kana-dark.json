@@ -726,10 +726,15 @@
                 "support.type.primitive",
                 "support.type.builtin",
                 "support.type.builtin.go",
-                "keyword.type"
+                "keyword.type",
+                "keyword.other.type.php",
+                "storage.type.built-in",
+                "storage.type.primitive",
+                "storage.type.numeric.rust"
             ],
             "settings": {
-                "foreground": "#80a898"
+                "foreground": "#80a898",
+                "fontStyle": ""
             }
         },
         {
