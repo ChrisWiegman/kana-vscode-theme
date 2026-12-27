@@ -10,15 +10,12 @@ A warm, earthy dark theme for Visual Studio Code inspired by [chriswiegman.com](
 - Soft, readable foreground text that reduces eye strain
 - Consistent accent colors throughout the UI and editor
 - Italic comments for improved readability
-- Balanced syntax contrast for JavaScript, Markdown, JSON, CSS, and terminal output
+- Balanced syntax contrast for JavaScript, TypeScript, Go, Python, Markdown, JSON and CSS
+- Matching colors for the terminal, debugger, source control graph, charts and chat
 
 ## Screenshots
 
 Kana Dark is designed to keep the chrome subdued while giving code enough contrast to stay easy to scan.
-
-### Full Editor Overview
-
-![Kana Dark full editor overview](./assets/marketplace/kana-dark-overview.png)
 
 ### JavaScript and TypeScript Contrast
 
@@ -51,27 +48,37 @@ Kana Dark is designed to keep the chrome subdued while giving code enough contra
 
 ## Development
 
+You'll need a current LTS version of [Node.js](https://nodejs.org).
+
 ```bash
 # Install dependencies
 make install
 
+# Validate the theme file
+make test
+
+# Add a changelog entry
+make change
+
 # Build the .vsix package
 make package
 
-# Check project status
-make status
-
-# Clean build artifacts
+# Remove build artifacts, node_modules and the local .claude folder
 make clean
 ```
 
-## Publishing
+To try a change, open the repository in VS Code, press `F5` and choose **VS Code Extension Development**. Then select **Kana Dark** in the new window.
 
-1. Run `make package` to generate the `.vsix` file
-2. Go to [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage)
-3. Sign in and select your publisher
-4. Click **+ New extension** → **Visual Studio Code**
-5. Upload the generated `.vsix` file
+## Releasing
+
+Pushing a version tag runs the tests, creates a GitHub release and publishes to the VS Code Marketplace.
+
+1. Run `npm version <version> --no-git-tag-version` to update `package.json` and `package-lock.json`
+2. Run `make changelog <version>` to collect the unreleased changelog entries
+3. Commit the changes and push them to `main`
+4. Tag the commit with the exact version, without a `v` prefix, and push the tag
+
+Publishing needs a Marketplace token in the `VSCE_PAT` repository secret.
 
 ## License
 
