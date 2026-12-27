@@ -1,16 +1,26 @@
 NPM := npm
 NPX := npx
 VSCE := node_modules/.bin/vsce
-ARGS = `arg="$(filter-out $@,$(MAKECMDGOALS))" && echo $${arg:-${1}}`
+
+# Take the version from "make changelog <version>" and keep make from treating it as a target.
+ifeq (changelog,$(firstword $(MAKECMDGOALS)))
+VERSION := $(word 2,$(MAKECMDGOALS))
+ifeq (,$(VERSION))
+$(error Usage: make changelog <version>)
+endif
+.PHONY: $(VERSION)
+$(VERSION):
+	@:
+endif
 
 .PHONY: changelog
 changelog: install
-	npx changie batch $(call ARGS,defaultstring)
-	npx changie merge
+	$(NPX) changie batch $(VERSION)
+	$(NPX) changie merge
 
 .PHONY: change
 change: install
-	npx changie new
+	$(NPX) changie new
 
 .PHONY: clean
 clean:
