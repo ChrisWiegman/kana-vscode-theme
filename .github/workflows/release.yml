@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      id-token: write
 
     steps:
       - name: Checkout code
@@ -71,6 +72,4 @@ jobs:
           files: "*.vsix"
 
       - name: Publish to VS Code Marketplace
-        run: node_modules/.bin/vsce publish --packagePath "./${{ steps.vars.outputs.vsix_file }}"
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+        run: node_modules/.bin/vsce publish --oidc --packagePath "./${{ steps.vars.outputs.vsix_file }}"

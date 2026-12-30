@@ -81,7 +81,7 @@ Pushing a version tag runs the tests, creates a GitHub release and publishes to 
 3. Commit the changes and push them to `main`
 4. Tag the commit with the exact version, without a `v` prefix, and push the tag
 
-Publishing needs a Marketplace token in the `VSCE_PAT` repository secret.
+Publishing uses a trusted publishing policy on the Marketplace that names this repository and `release.yml`, so no token is needed.
 
 ## License
 
