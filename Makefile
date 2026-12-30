@@ -47,11 +47,3 @@ colors:
 package:
 	rm -f *.vsix
 	$(VSCE) package
-
-.PHONY: login
-login:
-	$(VSCE) login ChrisWiegman
-
-.PHONY: publish
-publish: package
-	$(VSCE) publish
